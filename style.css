@@ -1,0 +1,172 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000000, #8b0000);
+  color: white;
+  opacity: 0;
+  transition: opacity 0.7s ease-in-out;
+}
+body.fade-in {
+  opacity: 1;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  color: white;
+}
+header h1 a {
+  text-decoration: none;
+  color: white;
+}
+
+header h1 a:hover {
+  color: #ff4d4d; /* hover effect */
+}
+
+header h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+#search {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: black 3px;
+  outline: black;
+  font-size: 14px;
+}
+
+/* Hidden utility */
+.hidden {
+  display: none;
+}
+
+/* Welcome Screen */
+.welcome-screen,
+.mood-screen {
+  margin-top: 100px;
+}
+
+#welcome input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+#welcome button,
+.mood-options button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #ff1e1e;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mood-options {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.mood-options button:hover {
+  background: #b30000;
+}
+
+/* Player */
+.player {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  max-width: 350px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.player img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #ff1e1e;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  min-width: 80px;
+}
+
+button:hover {
+  background: #b30000;
+}
+
+/* Song List */
+.song-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: 0;
+  margin-right: auto;
+  text-align: left;
+}
+
+.song {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: black;
+}
+
+.song:hover {
+  transform: scale(1.02);
+  background: #ffe5e5;
+}
+
+.song img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.song h3,
+.song p {
+  margin: 0;
+  color: black;
+}
+
+.song.highlight {
+  border: 2px solid #ff4500;
+  background: #fff0f0;
+}

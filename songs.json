@@ -1,0 +1,135 @@
+[
+  {
+    "title": "Afsanay",
+    "artist": "Young Stunners",
+    "src": "music/Afsanay.mp3.mp3",
+    "cover": "images/Afsanay.jpeg",
+    "mood": "sad"
+  },
+  {
+    "title": "Wishes",
+    "artist": "Talwinder",
+    "src": "music/wishes.mp3.mp3",
+    "cover": "images/wishes.jpg",
+    "mood": "happy"
+  },
+  {
+    "title": "Nasha",
+    "artist": "Talwinder",
+    "src": "music/Nasha.mp3.mp3",
+    "cover": "images/nasha.jpg",
+    "mood": "vibing"
+  },
+  {
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga",
+    "src": "music/Diewithsmile.mp3.mp3",
+    "cover": "images/Die wih a smile.jpg",
+    "mood": "sad"
+  },
+  {
+    "title": "Winning Speech",
+    "artist": "Karan Aujla",
+    "src": "music/winning speech.mp3",
+    "cover": "images/winning.jpg",
+    "mood": "joyful"
+  },
+  {
+    "title": "52 Bars",
+    "artist": "Karan Aujla",
+    "src": "music/52 bars.mp3",
+    "cover": "images/52.jpg",
+    "mood": "stressful"
+  },
+  {
+    "title": "High On Me",
+    "artist": "Talwinder",
+    "src": "music/high on you.mp3",
+    "cover": "images/high.jpg",
+    "mood": "vibing"
+  },
+  {
+    "title": "Jo Tu Na Mila",
+    "artist": "Asim Azhar",
+    "src": "music/jo tu na mila.mp3",
+    "cover": "images/jo tu na mila.jpg",
+    "mood": "sad"
+  },
+  {
+    "title": "Galat Fehmi",
+    "artist": "Asim Azhar",
+    "src": "music/galat fehmi.mp3",
+    "cover": "images/galat fehmi.jpg",
+    "mood": "stressful"
+  },
+  {
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "src": "music/perfect.mp3",
+    "cover": "images/perfect.jpg",
+    "mood": "happy"
+  },
+  {
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "src": "music/levitating.mp3",
+    "cover": "images/levitating.jpg",
+    "mood": "joyful"
+  },
+  {
+    "title": "Saiyaara",
+    "artist": "Faheem Abdullah",
+    "src": "music/saiyara.mp3",
+    "cover": "images/saiyaara.jpg",
+    "mood": "sad"
+  },
+  {
+    "title": "Afsos",
+    "artist": "Anuv Jain",
+    "src": "music/afsos.mp3",
+    "cover": "images/afsos.jpg",
+    "mood": "sad"
+  },
+  {
+    "title": "Barishen",
+    "artist": "Anuv Jain",
+    "src": "music/barishen.mp3",
+    "cover": "images/barishen.jpg",
+    "mood": "stressful"
+  },
+  {
+    "title": "Husn",
+    "artist": "Anuv Jain",
+    "src": "music/husn.mp3",
+    "cover": "images/husn.jpg",
+    "mood": "sad"
+  },
+  {
+    "title": "Jo Tu Mere Ho",
+    "artist": "Anuv Jain",
+    "src": "music/jotummereho.mp3",
+    "cover": "images/jo tun mere ho.jpg",
+    "mood": "happy"
+  },
+  {
+    "title": "Ishq",
+    "artist": "Faheem Abdullah",
+    "src": "music/ishq.mp3",
+    "cover": "images/ishq.jpg",
+    "mood": "happy"
+  },
+  {
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "src": "music/shape of you.mp3",
+    "cover": "images/shape of you.jpg",
+    "mood": "joyful"
+  },
+  {
+    "title": "Fell For You",
+    "artist": "SHUB",
+    "src": "music/fell for you.mp3",
+    "cover": "images/fell for you.jpg",
+    "mood": "vibing"
+  }
+]

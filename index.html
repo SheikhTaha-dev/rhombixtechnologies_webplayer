@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥 BeatBox Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+  <h1><a href="">🔥 BeatBox Player</a></h1>
+  <input type="text" id="search" placeholder="Search song...">
+</header>
+
+
+
+  <!-- Welcome Screen -->
+  <div id="welcome" class="welcome-screen">
+    <h2>Welcome to BeatBox 🎶</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button id="nameSubmit">Continue</button>
+  </div>
+
+  <!-- Mood Selection Screen -->
+  <div id="moodSelection" class="mood-screen hidden">
+    <h2>Hello, <span id="displayName"></span> 👋</h2>
+    <p>What's your mood today?</p>
+    <div class="mood-options">
+      <button data-mood="happy">😊 Happy</button>
+      <button data-mood="sad">😢 Sad</button>
+      <button data-mood="joyful">🤩 Joyful</button>
+      <button data-mood="stressful">😩 Stressful</button>
+      <button data-mood="vibing">🎧 Vibing</button>
+    </div>
+  </div>
+
+  <!-- Player Section -->
+  <div id="playerSection" class="hidden">
+  
+
+    <div class="player">
+      <img id="cover" src="images/ys.jpeg" alt="Cover">
+      <h2 id="title">Select a song</h2>
+      <p id="artist">Artist</p> <br> 
+      <audio id="audio"></audio>
+
+      <div class="controls">
+        <button id="prev">⏮ Prev</button>
+        <button id="playPause">▶ Play</button>
+        <button id="next">⏭ Next</button>
+      </div>
+    </div>
+
+    <div id="songList" class="song-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+<script>
+  window.addEventListener("load", () => {
+    document.body.classList.add("fade-in");
+  });
+</script>
+
+</html>

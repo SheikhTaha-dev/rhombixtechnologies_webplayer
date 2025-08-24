@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome - BeatBox Player</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #1db954, #191414);
+      color: white;
+      font-family: Arial, sans-serif;
+      opacity: 1;
+      transition: opacity 0.7s ease-in-out;
+    }
+
+    body.fade-out {
+      opacity: 0;
+    }
+
+    .welcome-container {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 320px;
+      animation: fadeIn 0.8s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .welcome-container h1 {
+      margin-bottom: 20px;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    button {
+      background: #1db954;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #17a44b;
+    }
+  </style>
+</head>
+<body>
+  <div class="welcome-container">
+    <h1>Welcome 🎵</h1>
+    <p>Please enter your name and select your mood</p>
+    
+    <form id="welcomeForm">
+      <input type="text" id="username" placeholder="Enter your name" required>
+      
+      <select id="mood" required>
+        <option value="" disabled selected>Select your mood</option>
+        <option value="happy">😊 Happy</option>
+        <option value="sad">😢 Sad</option>
+        <option value="joyful">😃 Joyful</option>
+        <option value="stressful">😩 Stressful</option>
+        <option value="vibing">🎧 Vibing</option>
+      </select>
+
+      <button type="submit">Continue ➡</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("welcomeForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const username = document.getElementById("username").value;
+      const mood = document.getElementById("mood").value;
+
+      // Store in localStorage
+      localStorage.setItem("username", username);
+      localStorage.setItem("mood", mood);
+
+      // Add fade-out effect
+      document.body.classList.add("fade-out");
+
+      // Redirect after transition
+      setTimeout(() => {
+        window.location.href = "index.html";
+      }, 700); // matches transition duration
+    });
+  </script>
+</body>
+</html>
